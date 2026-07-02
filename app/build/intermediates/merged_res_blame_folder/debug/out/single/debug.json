@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.movies.app-merged_res-56:/menu_toolbar_menu.xml.flat",
+        "source": "com.example.movies.app-main-58:/menu/toolbar_menu.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_fragment_favorites.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/drawable_ic_star_outline.xml.flat",
+        "source": "com.example.movies.app-main-58:/drawable/ic_star_outline.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_item_movie.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/item_movie.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/navigation_nav_graph.xml.flat",
+        "source": "com.example.movies.app-main-58:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_nav_header.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.movies.app-main-58:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.movies.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.movies.app-main-58:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.movies.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_fragment_add_movie.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/fragment_add_movie.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/menu_drawer_menu.xml.flat",
+        "source": "com.example.movies.app-main-58:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_activity_main.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/drawable_ic_star_filled.xml.flat",
+        "source": "com.example.movies.app-main-58:/drawable/ic_star_filled.xml"
+    },
+    {
+        "merged": "com.example.movies.app-merged_res-56:/layout_fragment_movies.xml.flat",
+        "source": "com.example.movies.app-main-58:/layout/fragment_movies.xml"
+    }
+]
